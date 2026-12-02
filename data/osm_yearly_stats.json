@@ -29,7 +29,7 @@
     "mappedFeatures": 236531686,
     "countries": 0,
     "apps": 0,
-    "newcontributors": 24837
+    "newcontributors": 24838
   },
   "2009": {
     "changesets": 2842898,
@@ -168,11 +168,11 @@
     "newcontributors": 156486
   },
   "2026": {
-    "changesets": 14344108,
-    "contributors": 308939,
-    "mappedFeatures": 1203184659,
+    "changesets": 15641494,
+    "contributors": 333541,
+    "mappedFeatures": 1344907136,
     "countries": 0,
-    "apps": 1286,
-    "newcontributors": 188076
+    "apps": 1675,
+    "newcontributors": 207859
   }
 }
